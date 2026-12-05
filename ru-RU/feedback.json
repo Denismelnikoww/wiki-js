@@ -1,0 +1,38 @@
+{
+  "title": "Product Feedback",
+  "description": "Ideas for the wiki, voted on and answered — sample content.",
+  "published": true,
+  "date": "2026-12-05T18:59:59.165Z",
+  "tags": [
+    "test"
+  ],
+  "editor": "feedback",
+  "dateCreated": "2026-12-05T18:59:59.165Z",
+  "content": {
+    "intro": "Tell us what would make this wiki better, and vote for the ideas you want most.\n\nEverything here was written by Generate Sample Content, and every idea carries the `test` tag — Purge Sample Content takes the whole board away again.",
+    "categories": [
+      {
+        "tag": "editor",
+        "label": "Editor"
+      },
+      {
+        "tag": "search",
+        "label": "Search"
+      },
+      {
+        "tag": "accessibility",
+        "label": "Accessibility"
+      },
+      {
+        "tag": "integrations",
+        "label": "Integrations"
+      }
+    ],
+    "submitterCategories": true,
+    "sort": "top",
+    "perPage": 20,
+    "acceptsIdeas": true,
+    "voting": true,
+    "submitNotice": ""
+  }
+}
