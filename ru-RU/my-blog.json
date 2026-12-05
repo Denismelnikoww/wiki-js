@@ -1,0 +1,30 @@
+{
+  "title": "My Blog",
+  "description": "A blog of release notes, tips and announcements — sample content.",
+  "published": true,
+  "date": "2026-12-05T18:59:58.085Z",
+  "tags": [
+    "test",
+    "guide"
+  ],
+  "editor": "blog",
+  "dateCreated": "2026-12-05T18:59:58.085Z",
+  "content": {
+    "layout": "cards",
+    "perPage": 10,
+    "sort": "newest",
+    "depth": 5,
+    "intro": "Notes from a team that does not exist, about a wiki that does.\n\nEverything here was written by Generate Sample Content, and every post carries the `test` tag — Purge Sample Content takes the whole blog away again.",
+    "show": {
+      "icon": true,
+      "description": true,
+      "author": true,
+      "date": true,
+      "tags": true
+    },
+    "sidebar": {
+      "tags": true,
+      "archive": true
+    }
+  }
+}
